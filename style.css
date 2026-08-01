@@ -864,19 +864,13 @@ body{
 /* ---------- Footer ---------- */
 
 .footer{
-
-    background-image:url("5.png");   /* Replace with your footer image */
-
+    background-image:url("5.png");
     background-repeat:no-repeat;
-
-    background-position:top center;
-
-    background-size:100% auto;
-
-    padding-top:280px;
-
+    background-position:center top;
+    background-size:contain;
+    min-height:900px;      /* adjust until entire image appears */
+    padding-top:500px;     /* pushes footer content below the image */
     padding-bottom:70px;
-
 }
 
 /* ---------- Footer Layout ---------- */
@@ -892,6 +886,8 @@ body{
     justify-content:space-between;
 
     gap:50px;
+
+    padding-top:80px;
 
 }
 
